@@ -6,7 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unpack Project ZIP
-        run: unzip -o smart-bullet-journal-android.zip
+        run: unzip -o "*.zip"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
